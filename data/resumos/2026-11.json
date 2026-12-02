@@ -1,0 +1,59 @@
+{
+  "mes": "novembro",
+  "gerado_em": "2026-12-02T10:15:33.271Z",
+  "atividade": true,
+  "projetos": [
+    {
+      "nome": "igordesouzabranco",
+      "commits": 7,
+      "novo": false
+    },
+    {
+      "nome": "lol-dashboard",
+      "commits": 1,
+      "novo": true
+    },
+    {
+      "nome": "devvrapped",
+      "commits": 12,
+      "novo": true
+    },
+    {
+      "nome": "collegium-api",
+      "commits": 3,
+      "novo": false
+    },
+    {
+      "nome": "uninet",
+      "commits": 3,
+      "novo": true
+    },
+    {
+      "nome": "projetoreact",
+      "commits": 3,
+      "novo": false
+    },
+    {
+      "nome": "origo-api",
+      "commits": 1,
+      "novo": false
+    },
+    {
+      "nome": "automescommits",
+      "commits": 6,
+      "novo": true
+    }
+  ],
+  "stacks": [
+    "JavaScript",
+    "PHP",
+    "HTML",
+    "CSS"
+  ],
+  "total_commits": 36,
+  "texto": "Resumo de novembro 🚀\n\n📦 Projetos novos: lol-dashboard, devvrapped, uninet, automescommits\n🔧 Mais ativos: devvrapped (12 commits), igordesouzabranco (7 commits), automescommits (6 commits)\n🧰 Stacks do mês: JavaScript, PHP, HTML, CSS\n📈 Total: 36 commits\n\ngithub.com/igordesouzabranco",
+  "imagem": {
+    "arquivo": "cobra4.jpg",
+    "url": "https://raw.githubusercontent.com/igordesouzabranco/automescommits/main/imagens/cobras/cobra4.jpg"
+  }
+}
